@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>Mine remembers last week, answers in my chats and stops when I say stop.</b><br>
-  Agent builder and teacher from Nuremberg · <a href="https://well-ux.com">Wellux</a> since 2020 · <i>context is all you need</i>
+  Agent-Builder · Builder von myOS · Nuremberg · <a href="https://well-ux.com">Wellux</a> · <i>context is all you need</i>
 </p>
 
 <p align="center">
@@ -124,13 +124,7 @@ I am drawn to technology outside the norm. Blockchain and AI hooked me, each in 
   <img alt="Claude Code, Codex, Hermes, OpenClaw, MCP, n8n, Python, TypeScript, Obsidian, Supabase, Vercel, Docker, GitHub Actions, Tailscale, launchd, Linear" src="assets/profile/stack-hell.svg" width="100%">
 </picture>
 
-### Work with me
-
-| For | What we do together |
-|:---|:---|
-| **Small and mid-sized companies** | Your own AI operating system: start small, keep the data at home, automate what eats your week. |
-| **Consultancies and executive teams** | Sparring on AI strategy and agent architecture with someone who runs his own AI OS every single day: what works, what breaks, what it costs. |
-| **Everyone else** | Learn to put AI to work with your own data, at your own pace. myOS is free and open source from 1 January 2027. |
+myOS goes open source on 2027-01-01, follow along.
 
 More on [well-ux.com](https://well-ux.com).
 
@@ -143,7 +137,7 @@ human: Marco Mengele
 based_in: Nuremberg, Germany
 does: builds myOS, an open-source operating system for one person and their agents
 believes: context is all you need
-company: Wellux, AI for small and mid-sized companies
+role: Agent-Builder · Builder of myOS
 reach_out: https://well-ux.com
 release: 2027-01-01T17:00+01:00
 house_rules:
